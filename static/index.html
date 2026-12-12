@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Grammar Error Correction</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <main class="app-shell">
+    <header>
+      <p class="eyebrow">NLP Application</p>
+      <h1>Grammar Error Correction</h1>
+      <p>Enter English text to detect, classify, and correct grammatical errors.</p>
+    </header>
+
+    <section class="card input-card">
+      <label for="text-input">Text to check</label>
+      <textarea id="text-input" maxlength="5000" placeholder="Example: She go to college every day."></textarea>
+      <label for="reference-input">Expected corrections (optional)</label>
+      <textarea id="reference-input" class="reference-input" maxlength="5000" placeholder="One reference sentence per line, in the same order as the input. Leave blank to skip evaluation."></textarea>
+      <div class="actions">
+        <button id="check-button" type="button">Check Grammar</button>
+        <button id="performance-button" class="secondary" type="button" hidden>Performance Evaluation</button>
+        <button id="clear-button" class="secondary" type="button">Clear</button>
+        <span id="status" role="status" aria-live="polite"></span>
+      </div>
+    </section>
+
+    <section id="output" class="output" aria-live="polite">
+      <div class="empty-state">Your correction results will appear here.</div>
+    </section>
+
+    <section id="evaluation-panel" class="evaluation-panel" aria-labelledby="evaluation-heading" hidden>
+      <div class="evaluation-heading">
+        <div>
+          <h2 id="evaluation-heading">Performance evaluation</h2>
+          <p>Per-sentence metrics are calculated only for checks with a supplied expected correction. Precision, recall, and F0.5 describe sentence-level error detection.</p>
+        </div>
+      </div>
+      <p id="evaluation-status" class="evaluation-status" role="status" aria-live="polite"></p>
+      <div id="metric-cards" class="metric-cards"></div>
+      <div class="metric-chart" id="metric-chart" aria-label="Recent correction activity"></div>
+      <div class="history-table-wrap">
+        <table class="evaluation-table">
+          <thead>
+            <tr>
+              <th scope="col">#</th>
+              <th scope="col">Checked</th>
+              <th scope="col">Input</th>
+              <th scope="col">Corrected</th>
+              <th scope="col">Expected</th>
+              <th scope="col">Category</th>
+              <th scope="col">Precision</th>
+              <th scope="col">Recall</th>
+              <th scope="col">F0.5</th>
+              <th scope="col">Exact match</th>
+            </tr>
+          </thead>
+          <tbody id="evaluation-rows"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="history-section" aria-labelledby="history-heading">
+      <div class="history-heading">
+        <div>
+          <h2 id="history-heading">Recent checks</h2>
+          <p>Latest 30 sentences shared by everyone using this app.</p>
+        </div>
+        <button id="clear-history-button" class="secondary" type="button">Clear shared history</button>
+      </div>
+      <p id="history-status" role="status" aria-live="polite"></p>
+      <div class="history-table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Checked</th>
+              <th scope="col">User given</th>
+              <th scope="col">Corrected</th>
+              <th scope="col">Expected</th>
+              <th scope="col">Category</th>
+            </tr>
+          </thead>
+          <tbody id="history-rows">
+            <tr><td class="history-empty" colspan="5">No checks yet.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>

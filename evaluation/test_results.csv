@@ -1,0 +1,31 @@
+original,expected,predicted,detected_error,exact_match,cumulative_precision,cumulative_recall,cumulative_f05,cumulative_exact_match
+She go to college every day.,She goes to college every day.,She goes to college every day.,True,True,1.0,1.0,1.0,1.0
+He have completed the assignment.,He has completed the assignment.,He has completed the assignment.,True,True,1.0,1.0,1.0,1.0
+They was playing cricket.,They were playing cricket.,They were playing cricket.,True,True,1.0,1.0,1.0,1.0
+I am interested on NLP.,I am interested in NLP.,I am interested in NLP.,True,True,1.0,1.0,1.0,1.0
+Each student have submitted the report.,Each student has submitted the report.,Each student has submitted the report.,True,True,1.0,1.0,1.0,1.0
+The results of the experiment is significant.,The results of the experiment are significant.,The results of the experiment are significant.,True,True,1.0,1.0,1.0,1.0
+She discussed about the research proposal.,She discussed the research proposal.,She discussed the research proposal.,True,True,1.0,1.0,1.0,1.0
+He bought an university book.,He bought a university book.,He bought a university book.,True,True,1.0,1.0,1.0,1.0
+I have seen him yesterday.,I saw him yesterday.,I saw him yesterday.,True,True,1.0,1.0,1.0,1.0
+The students completed their assignments.,The students completed their assignments.,The students completed their assignments.,False,True,1.0,1.0,1.0,1.0
+She play tennis on Sundays.,She plays tennis on Sundays.,She plays tennis on Sundays.,True,True,1.0,1.0,1.0,1.0
+We was waiting for the bus.,We were waiting for the bus.,We were waiting for the bus.,True,True,1.0,1.0,1.0,1.0
+My sister have a bicycle.,My sister has a bicycle.,My sister has a bicycle.,True,True,1.0,1.0,1.0,1.0
+The result of the tests are ready.,The result of the tests is ready.,The result of the tests is ready.,True,True,1.0,1.0,1.0,1.0
+The examples in this chapter is useful.,The examples in this chapter are useful.,The examples in this chapter are useful.,True,True,1.0,1.0,1.0,1.0
+I succeeded to finish the task.,I succeeded in finishing the task.,I succeeded in finishing the task.,True,True,1.0,1.0,1.0,1.0
+The rule depend of context.,The rule depends on context.,The rule depends on context.,True,True,1.0,1.0,1.0,1.0
+He is interested on biology.,He is interested in biology.,He is interested in biology.,True,True,1.0,1.0,1.0,1.0
+Everyone have submitted their work.,Everyone has submitted their work.,Everyone has submitted their work.,True,True,1.0,1.0,1.0,1.0
+Nobody are ready for the exam.,Nobody is ready for the exam.,Nobody is ready for the exam.,True,True,1.0,1.0,1.0,1.0
+A university library is open.,A university library is open.,A university library is open.,False,True,1.0,1.0,1.0,1.0
+An hour is enough.,An hour is enough.,An hour is enough.,False,True,1.0,1.0,1.0,1.0
+This students are waiting.,These students are waiting.,This students are waiting.,False,False,1.0,0.95,0.9895833333333334,0.9565217391304348
+These student is waiting.,This student is waiting.,These student is waiting.,False,False,1.0,0.9047619047619048,0.9793814432989691,0.9166666666666666
+I will visit Paris next summer.,I will visit Paris next summer.,I will visit Paris next summer.,False,True,1.0,0.9047619047619048,0.9793814432989691,0.92
+They live near the river.,They live near the river.,They live near the river.,False,True,1.0,0.9047619047619048,0.9793814432989691,0.9230769230769231
+The project was completed on time.,The project was completed on time.,The project was completed on time.,False,True,1.0,0.9047619047619048,0.9793814432989691,0.9259259259259259
+An orange is on the table.,An orange is on the table.,An orange is on the table.,False,True,1.0,0.9047619047619048,0.9793814432989691,0.9285714285714286
+She bought a red car.,She bought a red car.,She bought a red car.,False,True,1.0,0.9047619047619048,0.9793814432989691,0.9310344827586207
+We discussed the results carefully.,We discussed the results carefully.,We discussed the results carefully.,False,True,1.0,0.9047619047619048,0.9793814432989691,0.9333333333333333

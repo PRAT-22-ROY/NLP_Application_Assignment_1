@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+instance/
+GrammarErrorCorrection_PS-A (1).pdf

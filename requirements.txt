@@ -1,0 +1,3 @@
+Flask>=3.0
+spacy>=3.7
+language-tool-python>=2.9
