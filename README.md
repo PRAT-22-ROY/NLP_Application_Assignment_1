@@ -1,4 +1,4 @@
-# Grammar Error Correction Application
+# NLP Application Assignment 1: Grammar Error Correction
 
 Flask and JavaScript application for grammar error detection and correction.
 
